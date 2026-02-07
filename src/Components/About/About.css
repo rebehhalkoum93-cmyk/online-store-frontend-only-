@@ -1,0 +1,38 @@
+.about{
+    margin: 100px auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+width: 90%;
+}
+.about-left{
+    flex-basis: 40%;
+}
+.about-right{
+    flex-basis: 56%;
+    position: relative;
+    top: -90px;
+    left: -70px;
+}
+
+.about img{
+    width: 80%;
+    border-radius: 10px;
+    height: 350px;
+    position: relative;
+    top: -37px;
+}
+.about h3{
+    font-weight: 600;
+    color: #212ea0;
+}
+.about h2{
+    font-weight: 600;
+    color: #000f38;
+    margin: 10px 0;
+    max-width: 400px;
+}
+.about p{
+
+    color: #676767;
+}
